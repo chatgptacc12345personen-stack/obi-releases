@@ -1,11 +1,11 @@
 {
-    "version":  "0.0.13",
-    "notes":  "OBI Client 0.0.13",
-    "pub_date":  "2026-12-06T21:05:14Z",
+    "version":  "0.0.14",
+    "notes":  "OBI Client 0.0.14",
+    "pub_date":  "2026-12-06T21:28:35Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRei9iUDV5QTVaanhQTm11RUMrSVc2T1JnKzNEYVhlWUlOSmFJcURsOWg3NVU4RDdndVk2NGtvWjJ1VXB1ZWRQUmRvbkxONVFuQThWU3ZYUEd3Q29WVmJMR2xBYzBDQmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxMTEzCWZpbGU6T0JJIENsaWVudF8wLjAuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xMwpaRjdWR0pPRGFkQ0NpYldLc3QwTmE3SHV4a3RoV3M1WGdpSSttcjA1UnFmSGtvSjJZa0o5TmNrMXE1YXVkMkxVVXNQanUzWmc2UXVMM0QyNkU3Mk9DQT09Cg==",
-                                             "url":  "https://raw.githubusercontent.com/chatgptacc12345personen-stack/obi-releases/main/v0.0.13/OBI-0.0.13-Setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRei9iUDV5QTVaaitaMWYzRElLSFZtaVA3aERITzRsNUt6UUVtVHI5VnZPcVdyeXRFZXNTNzdLTVZ5K3k5Ty9VVDdicDF0czE2ZUFpaHJYNSt6VHFsOEZ1ODdSQmpDUXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyNTE0CWZpbGU6T0JJIENsaWVudF8wLjAuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xNApBdWFJR3BNRFhDbVl5RlhJaElOTW01dDRrMFEweDMyRERVbDA3QytLUSs5ZzErYURjNmduOHlUQWJpNlVmd2xBWW5lT1lvMnRmRTdXMlJOZzFONW9BZz09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/chatgptacc12345personen-stack/obi-releases/main/v0.0.14/OBI-0.0.14-Setup.exe"
                                          }
                   }
 }
